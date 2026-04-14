@@ -5,15 +5,15 @@ public class CellPhone {
     private String model;
     private String carrier;
     private String phoneNumber;
-    private String Owner;
+    private String owner;
 
     // Full Constructor
-    public CellPhone(int serialNumber, String model, String carrier, String phoneNumber, String Owner) {
+    public CellPhone(int serialNumber, String model, String carrier, String phoneNumber, String owner) {
         this.serialNumber = serialNumber;
         this.model = model;
         this.carrier = carrier;
         this.phoneNumber = phoneNumber;
-        this.Owner = Owner;
+        this.owner = owner;
     }
 
     // Default Constructor
@@ -35,7 +35,7 @@ public class CellPhone {
         return phoneNumber;
     }
     public String getOwner() {
-        return Owner;
+        return owner;
     }
 
     // Setter
@@ -52,7 +52,7 @@ public class CellPhone {
         this.phoneNumber = phoneNumber;
     }
     public void setOwner(String owner) {
-        this.Owner = owner;
+        this.owner = owner;
     }
 
 }
