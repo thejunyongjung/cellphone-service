@@ -11,6 +11,8 @@ public class CellPhoneApplication {
         getUserInput(reader, cellPhone);
         output(cellPhone);
 
+        reader.close();
+
 
     }
     public static void getUserInput(Scanner reader, CellPhone cellPhone) {
